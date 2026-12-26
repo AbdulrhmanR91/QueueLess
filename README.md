@@ -160,7 +160,7 @@ QueueLess is designed to address important software engineering challenges:
 
 Sprint 0 established the initial foundations of QueueLess, including product requirements, user roles, business rules, conceptual data modeling, and the proposed architecture.
 
-![QueueLess Sprint 0 Summary](docs/diagrams/08_sprint-0-summary.webp)
+![QueueLess Sprint 0 Summary](docs/diagrams/08_sprint-0-overview.webp)
 
 ---
 
