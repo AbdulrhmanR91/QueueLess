@@ -1,1 +1,2 @@
-
+# QueueLess — Problem Statement
+Public service centers often struggle to manage customer queues efficiently. Customers may not know their queue position or expected waiting time, resulting in wasted time and disruption to their daily activities. Employees face difficulties organizing queues and managing customer flow, which increases operational pressure. These issues negatively affect service efficiency and customer experience. QueueLess aims to provide a digital queue management platform that allows customers to join queues remotely or at the center, receive tickets, and track their waiting status. The expected outcome is a more organized service process and improved operational efficiency.
