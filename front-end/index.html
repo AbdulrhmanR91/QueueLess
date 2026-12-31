@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QueueLess | Smart Queue Management</title>
+
+    <meta
+        name="description"
+        content="QueueLess is a smart virtual queue management platform that helps customers book tickets and track their waiting time."
+    >
+
+    <link
+        rel="icon"
+        type="image/x-icon"
+        href="/assets/illustrations/decorative/clock-illustration.png"
+    >
+
+    <link rel="stylesheet" href="/front-end/css/style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <script src="/front-end/js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <nav aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                <img
+                    src="/assets/logo/queueless-logo.svg"
+                    alt="QueueLess logo"
+                    width="200"
+                >
+            </a>
+
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how">How it Works</a></li>
+                <li><a href="#roles">Roles</a></li>
+            </ul>
+
+            <a href="#ready" class="get-started-btn">
+                Get Started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <button
+                type="button"
+                class="menu-toggle"
+                id="mobile-menu"
+                aria-label="Toggle navigation"
+                aria-controls="nav-links"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-title">
+
+                    <p class="hero-note">
+                        ⚡ Smart Queue Management
+                    </p>
+
+                    <h1>
+                        Queue<span class="less">less</span>
+                    </h1>
+
+                    <h2>
+                        Skip the Wait. Get Things Done.
+                    </h2>
+
+                    <p>
+                        A modern virtual queue system that lets you book your turn,
+                        track your position, and enjoy a smoother service experience.
+                    </p>
+
+                </div>
+
+                <div class="hero-btn">
+
+                    <a href="#roles">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        Join Queue
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    id="hero-img"
+                    src="/assets/hero/QueueLess Waiting App Illustration.png"
+                    alt="Customer using QueueLess to track a virtual queue ticket"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURES ================= -->
+
+        <section class="features" id="features">
+
+            <div class="features-head">
+
+                <p class="section-label">
+                    Why Choose QueueLess?
+                </p>
+
+                <h2 class="section-heading">
+                    Take your ticket from home. Arrive when it's your turn.
+                </h2>
+
+            </div>
+
+            <div class="features-box">
+
+                <article class="box-features">
+
+                    <i class="fa-solid fa-bolt-lightning feature-icon"></i>
+
+                    <h3 class="box-title">
+                        Join Remotely
+                    </h3>
+
+                    <p class="box-content">
+                        Book your place in the queue from anywhere, anytime.
+                    </p>
+
+                </article>
+
+
+                <article class="box-features">
+
+                    <i class="fa-regular fa-clock feature-icon"></i>
+
+                    <h3 class="box-title">
+                        Track in Real-Time
+                    </h3>
+
+                    <p class="box-content">
+                        Know your position and estimated waiting time.
+                    </p>
+
+                </article>
+
+
+                <article class="box-features">
+
+                    <i class="fa-solid fa-users feature-icon"></i>
+
+                    <h3 class="box-title">
+                        Fair & Organized
+                    </h3>
+
+                    <p class="box-content">
+                        A smart queue for a smoother service flow.
+                    </p>
+
+                </article>
+
+
+                <article class="box-features">
+
+                    <i class="fa-solid fa-computer feature-icon"></i>
+
+                    <h3 class="box-title">
+                        Works Everywhere
+                    </h3>
+
+                    <p class="box-content">
+                        Desktop, tablet, or mobile — any device, any time.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <section class="how" id="how">
+
+            <div class="how-head">
+
+                <p class="section-label">
+                    How it Works
+                </p>
+
+                <h2 class="section-heading">
+                    Just a Few Simple Steps
+                </h2>
+
+            </div>
+
+
+            <div class="how-box">
+
+                <article class="how-features">
+
+                    <span class="box-number">1</span>
+
+                    <div class="how-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <h3 class="howbox-title">
+                        Choose a Service Center
+                    </h3>
+
+                    <p class="howbox-content">
+                        Select the nearest branch.
+                    </p>
+
+                </article>
+
+
+                <i class="fa-solid fa-arrow-right-long step-arrow"
+                   aria-hidden="true"></i>
+
+
+                <article class="how-features">
+
+                    <span class="box-number">2</span>
+
+                    <div class="how-icon">
+                        <i class="fa-solid fa-list-ul"></i>
+                    </div>
+
+                    <h3 class="howbox-title">
+                        Select a Service
+                    </h3>
+
+                    <p class="howbox-content">
+                        Pick the service you need.
+                    </p>
+
+                </article>
+
+
+                <i class="fa-solid fa-arrow-right-long step-arrow"
+                   aria-hidden="true"></i>
+
+
+                <article class="how-features">
+
+                    <span class="box-number">3</span>
+
+                    <div class="how-icon">
+                        <i class="fa-solid fa-ticket"></i>
+                    </div>
+
+                    <h3 class="howbox-title">
+                        Join the Queue
+                    </h3>
+
+                    <p class="howbox-content">
+                        Get your digital ticket.
+                    </p>
+
+                </article>
+
+
+                <i class="fa-solid fa-arrow-right-long step-arrow"
+                   aria-hidden="true"></i>
+
+
+                <article class="how-features">
+
+                    <span class="box-number">4</span>
+
+                    <div class="how-icon">
+                        <i class="fa-solid fa-chart-simple"></i>
+                    </div>
+
+                    <h3 class="howbox-title">
+                        Track Your Progress
+                    </h3>
+
+                    <p class="howbox-content">
+                        See your status in real-time.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= USER ROLES ================= -->
+
+        <section class="roles" id="roles">
+
+            <div class="roles-head">
+
+                <p class="section-label">
+                    For Everyone
+                </p>
+
+                <h2 class="section-heading">
+                    Designed for Every User
+                </h2>
+
+            </div>
+
+
+            <div class="roles-box">
+
+                <article class="role-card roles-customer">
+
+                    <div class="roles-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h3 class="rolesbox-title">
+                        Customers
+                    </h3>
+
+                    <p class="rolesbox-content">
+                        Book, track and wait with ease.
+                    </p>
+
+                    <a href="#ready">
+                        Join a Queue <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="role-card roles-staff">
+
+                    <div class="roles-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <h3 class="rolesbox-title">
+                        Staff
+                    </h3>
+
+                    <p class="rolesbox-content">
+                        Manage the queue and serve customers.
+                    </p>
+
+                    <a href="#ready">
+                        Staff Portal <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="role-card roles-manager">
+
+                    <div class="roles-icon">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+
+                    <h3 class="rolesbox-title">
+                        Branch Managers
+                    </h3>
+
+                    <p class="rolesbox-content">
+                        Monitor performance and optimize service.
+                    </p>
+
+                    <a href="#ready">
+                        View Dashboard <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="role-card roles-admin">
+
+                    <div class="roles-icon">
+                        <i class="fa-solid fa-gear"></i>
+                    </div>
+
+                    <h3 class="rolesbox-title">
+                        Admins
+                    </h3>
+
+                    <p class="rolesbox-content">
+                        Manage branches, services and employees.
+                    </p>
+
+                    <a href="#ready">
+                        Admin Panel <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CALL TO ACTION ================= -->
+
+        <section class="ready-box" id="ready">
+
+            <div class="ready-content">
+
+                <h2 class="ready-title">
+                    Ready to experience QueueLess?
+                </h2>
+
+                <p class="ready-body">
+                    Join a queue now and see the difference!
+                </p>
+
+            </div>
+
+            <div class="ready-btn">
+
+                <a href="#roles">
+                    Get Started <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <a href="#home">
+                <img
+                    src="/assets/logo/queueless-logo.svg"
+                    alt="QueueLess logo"
+                    width="250"
+                >
+            </a>
+
+        </div>
+
+
+        <div class="social-links">
+
+            <a
+                href="https://facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+            >
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+            >
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a
+                href="https://linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+            >
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+        </div>
+
+
+        <p>
+            &copy; 2026 QueueLess. All rights reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
+
+

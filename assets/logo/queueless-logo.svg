@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 112" role="img" aria-labelledby="title desc">
+<title id="title">QueueLess</title><desc id="desc">QueueLess clock and queue mark with wordmark.</desc>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38A1FF"/><stop offset="1" stop-color="#0757E8"/></linearGradient></defs>
+<g transform="translate(6 8)" fill="none" stroke="url(#blue)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M5 31h20M0 48h17M8 65h18"/>
+ <circle cx="58" cy="49" r="37" fill="#F5F7FA"/>
+ <path d="M58 27v23l16 10"/>
+ <path d="M83 76l12 12"/>
+</g>
+<text x="122" y="75" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-2" fill="#0D1B43">Queue<tspan fill="#1766F5">Less</tspan></text>
+</svg>
