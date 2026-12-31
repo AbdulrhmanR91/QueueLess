@@ -1,0 +1,765 @@
+
+/* ================= GENERAL ================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+        'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #10234b;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ================= HEADER & NAV ================= */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    font-size: large;
+    font-weight: bold;
+}
+
+nav ul a {
+    display: block;
+    padding: 14px 16px;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+nav ul a:hover,
+nav ul a:focus-visible {
+    color: #338bff;
+}
+
+.get-started-btn {
+    background-color: #338bff;
+    color: white;
+    border-radius: 30px;
+    padding: 14px 20px;
+    transition: background-color 0.3s ease;
+}
+
+.get-started-btn:hover {
+    background-color: #006bf6;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: #006bf6;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+    background-color: #f4f8ff;
+    min-height: 520px;
+    padding: 20px;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 140%;
+    height: 200px;
+    left: -20%;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero::before {
+    bottom: -145px;
+    background-color: #dceaff;
+}
+
+.hero::after {
+    bottom: -175px;
+    background-color: white;
+}
+
+.hero-content,
+.hero-image {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-title {
+    padding: 20px;
+    max-width: 600px;
+}
+
+.less {
+    color: #006bf6;
+}
+
+.hero h1 {
+    font-size: 100px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.hero h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.hero-title > p:not(.hero-note) {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.hero-note {
+    display: inline-block;
+    background-color: #ccdef5;
+    color: #006bf6;
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-btn {
+    margin: 10px;
+}
+
+.hero-btn a {
+    display: inline-block;
+    background-color: #157afd;
+    color: white;
+    border-radius: 30px;
+    padding: 20px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.hero-btn a:hover {
+    background-color: #006bf6;
+    transform: translateY(-3px);
+}
+
+.hero-btn i {
+    margin-right: 8px;
+}
+
+#hero-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ================= SHARED SECTION HEADINGS ================= */
+
+.features-head,
+.how-head,
+.roles-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.section-label {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #4290f6;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 0;
+}
+
+.section-heading {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+
+/* ================= FEATURES ================= */
+
+.features {
+    padding: 40px 20px;
+}
+
+.features-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+}
+
+.box-features {
+    flex: 1 1 220px;
+    max-width: 300px;
+    background-color: #f4f8ff;
+    padding: 25px 15px;
+    border-radius: 30px;
+    color: black;
+    text-align: center;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.box-features:hover {
+    background-color: #dfe9f9;
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    color: #006bf6;
+    font-size: 35px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+.box-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.box-content {
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* ================= HOW IT WORKS ================= */
+
+.how {
+    padding: 50px 20px;
+}
+
+.how-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.how-features {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.box-number {
+    background-color: #006bf6;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.how-icon {
+    width: 90px;
+    height: 90px;
+    background-color: #edf4ff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.how-icon i {
+    font-size: 35px;
+    color: #10234b;
+}
+
+.step-arrow {
+    font-size: 30px;
+    color: #a9c4e9;
+    flex-shrink: 0;
+}
+
+.howbox-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.howbox-content {
+    font-size: 16px;
+    margin: 0;
+}
+
+
+/* ================= USER ROLES ================= */
+
+.roles {
+    padding: 50px 20px;
+}
+
+.roles-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+}
+
+.role-card {
+    flex: 1 1 220px;
+    max-width: 300px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.role-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.roles-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.rolesbox-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.rolesbox-content {
+    font-size: 17px;
+    line-height: 1.5;
+    min-height: 50px;
+}
+
+.role-card a {
+    display: inline-block;
+    background-color: white;
+    font-size: 16px;
+    border-radius: 15px;
+    border: 2px solid currentColor;
+    padding: 10px 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.role-card a:hover {
+    background-color: var(--role-color);
+    color: white;
+}
+
+
+/* Customer */
+
+.roles-customer {
+    --role-color: #006bf6;
+    background-color: #f4f8ff;
+    color: var(--role-color);
+}
+
+
+/* Staff */
+
+.roles-staff {
+    --role-color: #7466e1;
+    background-color: #f2f2fe;
+    color: var(--role-color);
+}
+
+
+/* Branch Manager */
+
+.roles-manager {
+    --role-color: #166534;
+    background-color: #e9f8f2;
+    color: var(--role-color);
+}
+
+
+/* Admin */
+
+.roles-admin {
+    --role-color: #e0a964;
+    background-color: #fef3ec;
+    color: var(--role-color);
+}
+
+
+/* ================= CALL TO ACTION ================= */
+
+.ready-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    margin: 60px 40px 40px;
+    padding: 50px;
+
+    background-color: #006bf6;
+    border-radius: 20px;
+}
+
+.ready-title {
+    color: white;
+    font-size: 40px;
+    margin: 0 0 20px;
+}
+
+.ready-body {
+    color: white;
+    font-size: 25px;
+    margin: 0;
+}
+
+.ready-btn a {
+    display: inline-block;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 15px;
+    color: #006bf6;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.ready-btn a:hover {
+    background-color: #006bf6;
+    color: white;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 20px;
+    background-color: #f4f8ff;
+}
+
+footer p {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.social-links i {
+    font-size: 28px;
+    color: #006bf6;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ================= ACCESSIBILITY ================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ffad33;
+    outline-offset: 4px;
+}
+
+
+/* ================= RESPONSIVE: TABLET ================= */
+
+@media (max-width: 992px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .hero-title {
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: 75px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        max-width: 650px;
+    }
+
+    .how-box {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .how-features {
+        flex: 0 1 35%;
+    }
+
+    .step-arrow {
+        display: none;
+    }
+
+    .ready-title {
+        font-size: 32px;
+    }
+
+    .ready-body {
+        font-size: 20px;
+    }
+
+}
+
+
+/* ================= RESPONSIVE: MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        padding: 10px 15px;
+    }
+
+    .logo img {
+        width: 160px;
+    }
+
+    .get-started-btn {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        background-color: white;
+        padding: 10px 15px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+        z-index: 10;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul a {
+        padding: 12px;
+    }
+
+    .hero {
+        padding: 20px 10px 50px;
+    }
+
+    .hero-title {
+        padding: 10px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero-title > p:not(.hero-note) {
+        font-size: 17px;
+    }
+
+    .hero-note {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .section-heading {
+        font-size: 24px;
+    }
+
+    .features-box,
+    .roles-box {
+        justify-content: center;
+    }
+
+    .box-features,
+    .role-card {
+        flex: 1 1 100%;
+        max-width: 400px;
+    }
+
+    .how-box {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .how-features {
+        flex: none;
+        width: 100%;
+    }
+
+    .ready-box {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 30px 15px;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    .ready-title {
+        font-size: 28px;
+    }
+
+    .ready-body {
+        font-size: 18px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        max-width: 200px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .hero-note {
+        font-size: 14px;
+    }
+
+    .section-heading {
+        font-size: 21px;
+    }
+
+    .ready-title {
+        font-size: 24px;
+    }
+
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}
+

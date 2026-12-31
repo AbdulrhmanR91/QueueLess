@@ -8,7 +8,9 @@ It enables customers to join virtual queues remotely or directly from a service 
 
 The platform also provides staff with tools to manage customer queues and administrators with centralized control over branches, services, and employees.
 
-**Project Status:** Currently in Development 🚧
+**Project Status:** Sprint 1 — Web & Frontend Foundations 🚧
+
+The first QueueLess informational landing page has been implemented using HTML and CSS.
 
 ![QueueLess Overview](docs/diagrams/07_queueless-overview.webp)
 
@@ -166,7 +168,7 @@ Sprint 0 established the initial foundations of QueueLess, including product req
 
 ## 🗂️ Project Structure
 
-The repository currently focuses on project documentation and architectural planning.
+The repository contains project documentation, architecture diagrams, and the initial frontend implementation.
 
 ```text
 QueueLess/
@@ -175,19 +177,27 @@ QueueLess/
 ├── LICENSE
 ├── .gitignore
 │
+├── assets/
+│   ├── decorative/
+│   ├── hero/
+│   ├── icons/
+│   │   ├── common/
+│   │   └── features/
+│   ├── illustrations/
+│   │   ├── decorative/
+│   │   └── roles/
+│   └── logo/
+│
+├── front-end/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+│
 └── docs/
-    │
     ├── product/
-    │   ├── problem-statement.md
-    │   ├── requirements.md
-    │   ├── user-stories.md
-    │   └── roles-permissions.md
-    │
     ├── architecture/
-    │   ├── system-overview.md
-    │   ├── business-rules.md
-    │   └── data-model.md
-    │
     └── diagrams/
 ```
 
@@ -211,12 +221,16 @@ The following documents describe the current product and architectural foundatio
 
 ---
 
+
+
 ## 🚀 Development Roadmap
 
 QueueLess is being developed incrementally through dedicated development sprints.
 
 - [x] **Sprint 0** — Project Foundations & Documentation
 - [ ] **Sprint 1** — Web & Frontend Foundations
+  - [x] Build QueueLess informational landing page using HTML and CSS
+  - [ ] Complete remaining Sprint 1 tasks
 - [ ] **Sprint 2** — JavaScript & TypeScript
 - [ ] **Sprint 3** — Backend & REST APIs
 - [ ] **Sprint 4** — Database & Data Layer
@@ -225,11 +239,10 @@ QueueLess is being developed incrementally through dedicated development sprints
 - [ ] **Sprint 7** — System Integration & Real-time Updates
 - [ ] **Sprint 8** — Deployment & Cloud Operations
 
----
-
 ## 🛠️ Current Development Status
 
 **Completed:**
+
 - Initial product scope and problem statement.
 - Functional and non-functional requirements.
 - User stories and acceptance criteria.
@@ -238,10 +251,16 @@ QueueLess is being developed incrementally through dedicated development sprints
 - Core business rules.
 - Conceptual database model.
 - Initial project documentation and diagrams.
+- QueueLess informational landing page using HTML and CSS.
+- Initial frontend assets and project structure.
+
+**Current Focus:**
+
+Continue Sprint 1 — Web & Frontend Foundations.
 
 **Next Milestone:**
 
-Build the first QueueLess frontend interface using HTML and CSS.
+Complete the remaining Sprint 1 tasks and prepare the frontend foundations for JavaScript development.
 
 The architecture, requirements, and development roadmap may evolve as the project progresses and technical decisions are validated.
 
